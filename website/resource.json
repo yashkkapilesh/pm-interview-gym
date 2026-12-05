@@ -1,0 +1,18 @@
+{
+  "id": "pm-interview-gym",
+  "title": "PM Interview Gym",
+  "category": "planning-launch-operations",
+  "summary": "Practise the answer. See the weak rounds.",
+  "useCase": "Practise product-sense, execution, strategy and behavioral interview questions by typing or using optional browser speech recognition, then review a deterministic six-round rubric.",
+  "output": "A round-by-round scorecard, evidence and feedback, follow-up questions, HTML/JSON reports and a share card.",
+  "platform": "Browser app + Node CLI",
+  "type": "tool",
+  "rank": -48,
+  "helpers": [],
+  "image": "assets/tools/pm-interview-gym-900.webp",
+  "imageAlt": "Conceptual editorial cover for PM Interview Gym.",
+  "repository": "https://github.com/yashkkapilesh/pm-interview-gym",
+  "download": "downloads/tools/pm-interview-gym-source.zip",
+  "page": "resources/pm-interview-gym.html",
+  "launch": "tools/github/pm-interview-gym/web/"
+}

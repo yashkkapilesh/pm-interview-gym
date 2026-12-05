@@ -1,3 +1,4 @@
+import { enhanceHtml } from './presentation.js';
 // Self-contained HTML report: gold band with the finding and key figures, the judge's scorecard as
 // the picture, then round-by-round details. Strict CSP, embedded fonts, no scripts.
 import { esc } from './escape.js';
@@ -100,7 +101,7 @@ function roundRows(r) {
  * @param {import('../score.js').Report} r
  * @param {{commentary?: string, theme?: 'light'|'dark'}} [opts]
  */
-export function renderHtml(r, opts = {}) {
+function raw_renderHtml(r, opts = {}) {
   const q = r.question;
   const won = r.rounds.filter((x) => x.points >= 8).length;
   const time = r.stats.seconds !== undefined ? clock(r.stats.seconds) : clock((r.stats.words / WORDS_PER_MINUTE) * 60);
@@ -171,3 +172,5 @@ ${opts.commentary ? `<section><h2>Interviewer commentary (optional model)</h2><p
 </html>
 `;
 }
+
+export function renderHtml(...args) { return enhanceHtml(raw_renderHtml(...args)); }

@@ -173,7 +173,7 @@ if (!SR) {
   voiceBtn.disabled = true;
   $('voiceNote').textContent = 'Voice answers need a browser with speech recognition (recent Chrome, Edge or Safari). Typing works everywhere.';
 } else {
-  $('voiceNote').textContent = 'Speak starts the timer and writes what you say into the answer box.';
+  $('voiceNote').textContent = 'Speak starts the timer and transcribes your answer. Your browser may send audio to its speech-recognition service; type instead to keep your answer in this tab.';
   voiceBtn.addEventListener('click', () => {
     if (rec) {
       rec.stop();
