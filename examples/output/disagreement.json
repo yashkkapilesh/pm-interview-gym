@@ -1,0 +1,321 @@
+{
+  "tool": "pm-interview-gym",
+  "version": "0.1.0",
+  "source": "examples/answers/disagreement.md",
+  "question": {
+    "id": "bh-conflict",
+    "type": "behavioural",
+    "company": "any",
+    "difficulty": "medium",
+    "minutes": 5,
+    "keywords": [
+      "engineer",
+      "disagree",
+      "listened",
+      "data",
+      "compromise",
+      "relationship",
+      "outcome"
+    ],
+    "title": "Tell me about a time you disagreed with an engineering lead.",
+    "prompt": "",
+    "followups": {
+      "structure": "What was the situation, briefly, before the disagreement?",
+      "ownership": "What did you personally do, as opposed to the team?",
+      "result": "What was the measurable outcome?",
+      "reflection": "What would you do differently now?",
+      "tradeoffs": "What did you give up to resolve it?"
+    },
+    "good": [
+      "Sets the scene quickly (situation, task).",
+      "Describes their own actions, using \"I\".",
+      "Shows listening and how the disagreement was resolved.",
+      "Ends with a result and a lesson."
+    ],
+    "source": "questions/behavioural/bh-conflict.md"
+  },
+  "rounds": [
+    {
+      "n": 1,
+      "id": "star",
+      "label": "Story",
+      "asks": "Tells a clear story: situation, task, action, result",
+      "points": 10,
+      "running": 10,
+      "hits": [
+        {
+          "signal": "situation",
+          "label": "Sets the situation",
+          "line": 5,
+          "text": "At my last company I was the PM for the billing team,…"
+        },
+        {
+          "signal": "task",
+          "label": "States the task or goal",
+          "line": 5,
+          "text": "…planning a rewrite of the invoicing service. My goal was to ship usage-based pricing by the end of the…"
+        },
+        {
+          "signal": "action",
+          "label": "Describes the actions taken",
+          "line": 9,
+          "text": "Instead of arguing in the planning meeting, I asked Sam for an hour to understand his concerns. I…"
+        },
+        {
+          "signal": "outcome",
+          "label": "Closes with the outcome",
+          "line": 13,
+          "text": "As a result we shipped usage-based pricing two weeks late…"
+        }
+      ],
+      "missing": [],
+      "note": "Sets the situation, States the task or goal, Describes the actions taken, Closes with the outcome",
+      "fix": ""
+    },
+    {
+      "n": 2,
+      "id": "ownership",
+      "label": "Ownership",
+      "asks": "Says what \"I\" did, not only what \"we\" did, and owns the outcome",
+      "points": 7,
+      "running": 17,
+      "hits": [
+        {
+          "signal": "ratio",
+          "label": "Speaks mostly in the first person",
+          "line": 0,
+          "text": "12 \"I/my\" to 6 \"we/our\""
+        },
+        {
+          "signal": "verbs",
+          "label": "Uses first-person action verbs",
+          "line": 9,
+          "text": "Instead of arguing in the planning meeting, I asked Sam for an hour to understand his concerns. I…"
+        }
+      ],
+      "missing": [
+        "Owns the outcome"
+      ],
+      "note": "12 I/my, 6 we/our (67% first person)",
+      "fix": "Say \"I\" for the parts you did: the decision you made, the meeting you called, the analysis you ran. Keep \"we\" for the team's work."
+    },
+    {
+      "n": 3,
+      "id": "result",
+      "label": "Result",
+      "asks": "Quantifies the outcome for customers or the business",
+      "points": 7,
+      "running": 24,
+      "hits": [
+        {
+          "signal": "impact",
+          "label": "States the impact",
+          "line": 13,
+          "text": "As a result we shipped usage-based pricing two weeks late rather…"
+        },
+        {
+          "signal": "number",
+          "label": "Puts a number on it",
+          "line": 13,
+          "text": "…closed two of the three deals, worth about $400k a year, and billing incidents dropped to…"
+        }
+      ],
+      "missing": [
+        "Says over what time",
+        "Says who benefited"
+      ],
+      "note": "Missing: says over what time, says who benefited",
+      "fix": "End with the result in numbers: what changed, by how much, over what time, and for whom."
+    },
+    {
+      "n": 4,
+      "id": "reflection",
+      "label": "Reflection",
+      "asks": "Shows what was learned and what changed afterwards",
+      "points": 10,
+      "running": 34,
+      "hits": [
+        {
+          "signal": "learned",
+          "label": "Says what it learned",
+          "line": 9,
+          "text": "…Sam for an hour to understand his concerns. I learned that the old service had caused two billing…"
+        },
+        {
+          "signal": "differently",
+          "label": "Says what it would do differently",
+          "line": 15,
+          "text": "Looking back, I learned to ask about the pain behind a…"
+        },
+        {
+          "signal": "since",
+          "label": "Shows a lasting change",
+          "line": 15,
+          "text": "…proposal before debating the timeline. Since then I always ask engineers what is waking them up…"
+        }
+      ],
+      "missing": [],
+      "note": "Says what it learned, Says what it would do differently, Shows a lasting change",
+      "fix": ""
+    },
+    {
+      "n": 5,
+      "id": "tradeoffs",
+      "label": "Trade-offs",
+      "asks": "Weighs options, names risks and says what it would not do",
+      "points": 10,
+      "running": 44,
+      "hits": [
+        {
+          "signal": "tradeoff",
+          "label": "Names a trade-off",
+          "line": 11,
+          "text": "…up and shared it with our director so the trade-off was visible."
+        },
+        {
+          "signal": "contrast",
+          "label": "Compares options",
+          "line": 9,
+          "text": "Instead of arguing in the planning meeting, I asked Sam…"
+        },
+        {
+          "signal": "risk",
+          "label": "Names a risk or downside",
+          "line": 7,
+          "text": "…I disagreed, because that put the deals at risk."
+        },
+        {
+          "signal": "cut",
+          "label": "Says what it would not do",
+          "line": 11,
+          "text": "…that usage pricing would touch, and to park the rest. I wrote the plan up and shared it…"
+        }
+      ],
+      "missing": [
+        "Makes the call conditional on evidence"
+      ],
+      "note": "Names a trade-off, Compares options, Names a risk or downside, Says what it would not do",
+      "fix": ""
+    },
+    {
+      "n": 6,
+      "id": "time",
+      "label": "Timing",
+      "asks": "Fits the time box: not rushed, not rambling",
+      "points": 10,
+      "running": 54,
+      "hits": [
+        {
+          "signal": "time",
+          "label": "Fits the time box",
+          "line": 0,
+          "text": "4:20 timed, target 5 min (on time)"
+        }
+      ],
+      "missing": [],
+      "note": "4:20 timed, target 5 min (on time)",
+      "fix": ""
+    }
+  ],
+  "total": 54,
+  "max": 60,
+  "percent": 90,
+  "decision": {
+    "key": "unanimous",
+    "label": "Won by unanimous decision",
+    "short": "Unanimous decision",
+    "plain": "Strong answer. Ready for the real thing."
+  },
+  "headlineShort": "Unanimous decision, weakest on ownership",
+  "headline": "Won by unanimous decision, weakest on ownership",
+  "summary": "54 of 60 points across 6 rounds. Strongest round: story (10). 2 rounds under 8: ownership, result.",
+  "stats": {
+    "words": 239,
+    "seconds": 260,
+    "keywordsHit": [
+      "engineer",
+      "disagree",
+      "data"
+    ],
+    "keywordsMissed": [
+      "listened",
+      "compromise",
+      "relationship",
+      "outcome"
+    ]
+  },
+  "followups": [
+    {
+      "round": "Ownership",
+      "question": "What did you personally do, as opposed to the team?"
+    },
+    {
+      "round": "Result",
+      "question": "What was the measurable outcome?"
+    }
+  ],
+  "best": {
+    "n": 1,
+    "id": "star",
+    "label": "Story",
+    "asks": "Tells a clear story: situation, task, action, result",
+    "points": 10,
+    "running": 10,
+    "hits": [
+      {
+        "signal": "situation",
+        "label": "Sets the situation",
+        "line": 5,
+        "text": "At my last company I was the PM for the billing team,…"
+      },
+      {
+        "signal": "task",
+        "label": "States the task or goal",
+        "line": 5,
+        "text": "…planning a rewrite of the invoicing service. My goal was to ship usage-based pricing by the end of the…"
+      },
+      {
+        "signal": "action",
+        "label": "Describes the actions taken",
+        "line": 9,
+        "text": "Instead of arguing in the planning meeting, I asked Sam for an hour to understand his concerns. I…"
+      },
+      {
+        "signal": "outcome",
+        "label": "Closes with the outcome",
+        "line": 13,
+        "text": "As a result we shipped usage-based pricing two weeks late…"
+      }
+    ],
+    "missing": [],
+    "note": "Sets the situation, States the task or goal, Describes the actions taken, Closes with the outcome",
+    "fix": ""
+  },
+  "worst": {
+    "n": 2,
+    "id": "ownership",
+    "label": "Ownership",
+    "asks": "Says what \"I\" did, not only what \"we\" did, and owns the outcome",
+    "points": 7,
+    "running": 17,
+    "hits": [
+      {
+        "signal": "ratio",
+        "label": "Speaks mostly in the first person",
+        "line": 0,
+        "text": "12 \"I/my\" to 6 \"we/our\""
+      },
+      {
+        "signal": "verbs",
+        "label": "Uses first-person action verbs",
+        "line": 9,
+        "text": "Instead of arguing in the planning meeting, I asked Sam for an hour to understand his concerns. I…"
+      }
+    ],
+    "missing": [
+      "Owns the outcome"
+    ],
+    "note": "12 I/my, 6 we/our (67% first person)",
+    "fix": "Say \"I\" for the parts you did: the decision you made, the meeting you called, the analysis you ran. Keep \"we\" for the team's work."
+  }
+}

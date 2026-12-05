@@ -1,0 +1,27 @@
+name: Bug report
+description: An answer is scored wrong, a question will not load, something crashes or renders badly.
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: Include the command you ran, the question id and the output. A short invented answer that reproduces the issue is ideal.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+  - type: input
+    id: version
+    attributes:
+      label: pm-interview-gym version and Node version
+      placeholder: pm-interview-gym 0.1.0, Node 22.x
+    validations:
+      required: true
+  - type: dropdown
+    id: surface
+    attributes:
+      label: Where?
+      options: [CLI, Web app, Voice mode, Agent skill, Library API]

@@ -1,0 +1,323 @@
+{
+  "tool": "pm-interview-gym",
+  "version": "0.1.0",
+  "source": "examples/answers/transit-app.md",
+  "question": {
+    "id": "ps-transit-app",
+    "type": "product-sense",
+    "company": "any",
+    "difficulty": "medium",
+    "minutes": 8,
+    "keywords": [
+      "commuter",
+      "delay",
+      "real-time",
+      "accessibility",
+      "notification",
+      "route",
+      "transfer"
+    ],
+    "title": "Design a public transit app for a mid-sized city",
+    "prompt": "The city runs buses and one tram line. Ridership is flat and the current app gets a 2.1 star rating. Design the product you would build.",
+    "followups": {
+      "clarify": "Who did you decide not to design for, and why?",
+      "user": "Walk me through one rider's worst morning. Where does the app help?",
+      "metrics": "What single number tells you version one worked, and what would stop you shipping?",
+      "tradeoffs": "Real-time accuracy costs money. What would you cut to pay for it?",
+      "structure": "Summarise your answer in three sentences."
+    },
+    "good": [
+      "Picks one rider segment (daily commuters, occasional riders, riders with access needs) and says why.",
+      "Names the painful moments: not knowing if the bus is late, missed transfers, unclear fares.",
+      "Prioritises a small set of solutions and explains what was left out.",
+      "Ends with a success metric and a guardrail."
+    ],
+    "source": "questions/product-sense/ps-transit-app.md"
+  },
+  "rounds": [
+    {
+      "n": 1,
+      "id": "clarify",
+      "label": "Clarifying",
+      "asks": "Asks about the goal, scope and constraints, or states assumptions, before solving",
+      "points": 10,
+      "running": 10,
+      "hits": [
+        {
+          "signal": "question",
+          "label": "Asks the interviewer a question early",
+          "line": 5,
+          "text": "Before I start, can I check two things? Is the goal more riders, or happier existing…"
+        },
+        {
+          "signal": "assume",
+          "label": "States an assumption",
+          "line": 5,
+          "text": "…beyond the app, like stop signage? I'll assume the goal is to grow weekday ridership and…"
+        },
+        {
+          "signal": "goal",
+          "label": "Pins down the goal",
+          "line": 5,
+          "text": "Before I start, can I check two things? Is the goal more riders, or happier existing riders? And…"
+        },
+        {
+          "signal": "scope",
+          "label": "Sets scope or constraints",
+          "line": 17,
+          "text": "I'd focus on daily commuters first. They are the biggest…"
+        }
+      ],
+      "missing": [
+        "Says it wants to clarify"
+      ],
+      "note": "Asks the interviewer a question early, States an assumption, Pins down the goal, Sets scope or constraints",
+      "fix": ""
+    },
+    {
+      "n": 2,
+      "id": "user",
+      "label": "User focus",
+      "asks": "Picks a specific user, names their pain and grounds ideas in a real moment",
+      "points": 10,
+      "running": 20,
+      "hits": [
+        {
+          "signal": "user",
+          "label": "Talks about users or customers",
+          "line": 5,
+          "text": "…can I check two things? Is the goal more riders, or happier existing riders? And is the city…"
+        },
+        {
+          "signal": "segment",
+          "label": "Segments users and picks one",
+          "line": 11,
+          "text": "There are three groups of riders I can think of:"
+        },
+        {
+          "signal": "pain",
+          "label": "Names a pain point",
+          "line": 7,
+          "text": "I'll go through it in four parts: users, their problems, solutions, and how we pick one."
+        },
+        {
+          "signal": "moment",
+          "label": "Grounds it in a real moment or journey",
+          "line": 21,
+          "text": "Imagine Dana, who takes the 14 bus at 7:40 to get to…"
+        },
+        {
+          "signal": "prioritise",
+          "label": "Chooses whom to serve first",
+          "line": 17,
+          "text": "I'd focus on daily commuters first. They are the biggest…"
+        }
+      ],
+      "missing": [],
+      "note": "Talks about users or customers, Segments users and picks one, Names a pain point, Grounds it in a real moment or journey, Chooses whom to serve first",
+      "fix": ""
+    },
+    {
+      "n": 3,
+      "id": "structure",
+      "label": "Structure",
+      "asks": "Signposts an approach, moves through it in order and lands a summary",
+      "points": 10,
+      "running": 30,
+      "hits": [
+        {
+          "signal": "plan",
+          "label": "Announces an approach",
+          "line": 5,
+          "text": "Before I start, can I check two things? Is the goal more riders, or happier existing…"
+        },
+        {
+          "signal": "sequence",
+          "label": "Moves in ordered steps",
+          "line": 17,
+          "text": "I'd focus on daily commuters first. They are the biggest group, they decide…"
+        },
+        {
+          "signal": "layout",
+          "label": "Laid out as a list or sections",
+          "line": 9,
+          "text": "## Users"
+        },
+        {
+          "signal": "summary",
+          "label": "Lands a summary",
+          "line": 33,
+          "text": "To recap: focus on daily commuters, fix the \"is my bus…"
+        }
+      ],
+      "missing": [],
+      "note": "Announces an approach, Moves in ordered steps, Laid out as a list or sections, Lands a summary",
+      "fix": ""
+    },
+    {
+      "n": 4,
+      "id": "metrics",
+      "label": "Metrics",
+      "asks": "Defines success with specific metrics, a target and a guardrail",
+      "points": 2,
+      "running": 32,
+      "hits": [],
+      "missing": [
+        "Defines success",
+        "Names a specific metric",
+        "Puts a number on it",
+        "Adds a guardrail or counter-metric",
+        "Sets a target or baseline"
+      ],
+      "note": "Nothing the judges could count",
+      "fix": "Pick one success metric tied to the goal, give it a target (\"repeat orders from 20% to 30% in 90 days\") and name a guardrail you will not let get worse."
+    },
+    {
+      "n": 5,
+      "id": "tradeoffs",
+      "label": "Trade-offs",
+      "asks": "Weighs options, names risks and says what it would not do",
+      "points": 8,
+      "running": 40,
+      "hits": [
+        {
+          "signal": "contrast",
+          "label": "Compares options",
+          "line": 25,
+          "text": "…are honest, with a clear \"no live data\" state instead of a fake schedule. Second, a transfer alert…"
+        },
+        {
+          "signal": "risk",
+          "label": "Names a risk or downside",
+          "line": 31,
+          "text": "…before promising live times citywide. The downside is that riders on other routes wait longer…"
+        },
+        {
+          "signal": "cut",
+          "label": "Says what it would not do",
+          "line": 31,
+          "text": "…would hurt trust more than shipping late. I would not build trip planning for visitors in version one;…"
+        }
+      ],
+      "missing": [
+        "Names a trade-off",
+        "Makes the call conditional on evidence"
+      ],
+      "note": "Compares options, Names a risk or downside, Says what it would not do",
+      "fix": ""
+    },
+    {
+      "n": 6,
+      "id": "time",
+      "label": "Timing",
+      "asks": "Fits the time box: not rushed, not rambling",
+      "points": 10,
+      "running": 50,
+      "hits": [
+        {
+          "signal": "time",
+          "label": "Fits the time box",
+          "line": 0,
+          "text": "6:45 timed, target 8 min (on time)"
+        }
+      ],
+      "missing": [],
+      "note": "6:45 timed, target 8 min (on time)",
+      "fix": ""
+    }
+  ],
+  "total": 50,
+  "max": 60,
+  "percent": 83,
+  "decision": {
+    "key": "unanimous",
+    "label": "Won by unanimous decision",
+    "short": "Unanimous decision",
+    "plain": "Strong answer. Ready for the real thing."
+  },
+  "headlineShort": "Unanimous decision, lost the metrics round",
+  "headline": "Won by unanimous decision, but lost the metrics round",
+  "summary": "50 of 60 points across 6 rounds. Strongest round: clarifying (10). 1 round under 8: metrics.",
+  "stats": {
+    "words": 433,
+    "seconds": 405,
+    "keywordsHit": [
+      "commuter",
+      "accessibility",
+      "route",
+      "transfer"
+    ],
+    "keywordsMissed": [
+      "delay",
+      "real-time",
+      "notification"
+    ]
+  },
+  "followups": [
+    {
+      "round": "Metrics",
+      "question": "What single number tells you version one worked, and what would stop you shipping?"
+    },
+    {
+      "round": "Trade-offs",
+      "question": "Real-time accuracy costs money. What would you cut to pay for it?"
+    }
+  ],
+  "best": {
+    "n": 1,
+    "id": "clarify",
+    "label": "Clarifying",
+    "asks": "Asks about the goal, scope and constraints, or states assumptions, before solving",
+    "points": 10,
+    "running": 10,
+    "hits": [
+      {
+        "signal": "question",
+        "label": "Asks the interviewer a question early",
+        "line": 5,
+        "text": "Before I start, can I check two things? Is the goal more riders, or happier existing…"
+      },
+      {
+        "signal": "assume",
+        "label": "States an assumption",
+        "line": 5,
+        "text": "…beyond the app, like stop signage? I'll assume the goal is to grow weekday ridership and…"
+      },
+      {
+        "signal": "goal",
+        "label": "Pins down the goal",
+        "line": 5,
+        "text": "Before I start, can I check two things? Is the goal more riders, or happier existing riders? And…"
+      },
+      {
+        "signal": "scope",
+        "label": "Sets scope or constraints",
+        "line": 17,
+        "text": "I'd focus on daily commuters first. They are the biggest…"
+      }
+    ],
+    "missing": [
+      "Says it wants to clarify"
+    ],
+    "note": "Asks the interviewer a question early, States an assumption, Pins down the goal, Sets scope or constraints",
+    "fix": ""
+  },
+  "worst": {
+    "n": 4,
+    "id": "metrics",
+    "label": "Metrics",
+    "asks": "Defines success with specific metrics, a target and a guardrail",
+    "points": 2,
+    "running": 32,
+    "hits": [],
+    "missing": [
+      "Defines success",
+      "Names a specific metric",
+      "Puts a number on it",
+      "Adds a guardrail or counter-metric",
+      "Sets a target or baseline"
+    ],
+    "note": "Nothing the judges could count",
+    "fix": "Pick one success metric tied to the goal, give it a target (\"repeat orders from 20% to 30% in 90 days\") and name a guardrail you will not let get worse."
+  }
+}

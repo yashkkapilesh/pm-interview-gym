@@ -1,0 +1,46 @@
+{
+  "name": "pm-interview-gym",
+  "version": "0.1.0",
+  "description": "Mock PM interviews scored like a boxing judge: a 24-question bank (product sense, execution, strategy, behavioural), text or voice answers, and deterministic six-round rubric scoring with a scorecard, follow-ups and a share card. Local, no API key.",
+  "type": "module",
+  "bin": {
+    "pm-interview-gym": "bin/pm-interview-gym.js"
+  },
+  "exports": {
+    ".": "./src/index.js",
+    "./render": "./src/render/index.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "web/",
+    "questions/",
+    "skill/",
+    "examples/answers/",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "lint": "node scripts/lint.js",
+    "demo": "node bin/pm-interview-gym.js demo",
+    "examples": "node scripts/build-examples.js",
+    "web": "node bin/pm-interview-gym.js web"
+  },
+  "keywords": ["product-management", "pm-interview", "interview-practice", "mock-interview", "product-sense", "rubric", "career", "cli", "deterministic", "local-first", "web-speech", "agent-skill"],
+  "author": "yashkkapilesh",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yashkkapilesh/pm-interview-gym.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yashkkapilesh/pm-interview-gym/issues"
+  },
+  "homepage": "https://github.com/yashkkapilesh/pm-interview-gym#readme"
+}

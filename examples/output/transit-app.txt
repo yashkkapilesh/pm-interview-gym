@@ -1,0 +1,48 @@
+
+  pm-interview-gym  Product sense, 8-minute answer
+                    Design a public transit app for a mid-sized city
+
+  50/60  Won by unanimous decision, but lost the metrics round
+  50 of 60 points across 6 rounds. Strongest round: clarifying (10). 1 round
+  under 8: metrics. Strong answer. Ready for the real thing.
+
+  Rd  Round        Points        Score  Total
+   1  Clarifying   ■■■■■■■■■■     10     10
+   2  User focus   ■■■■■■■■■■     10     20
+   3  Structure    ■■■■■■■■■■     10     30
+   4  Metrics      ■■□□□□□□□□      2     32
+   5  Trade-offs   ■■■■■■■■□□      8     40
+   6  Timing       ■■■■■■■■■■     10     50
+      Decision     Won by unanimous decision
+
+  Time    6:45 timed, target 8 min      Words 433      Topic words 4/7
+
+  Rounds to win next time
+  Metrics 2     Pick one success metric tied to the goal, give it a target
+                ("repeat orders from 20% to 30% in 90 days") and name a
+                guardrail you will not let get worse.
+
+  Evidence
+  Clarifying  line 5   Asks the interviewer a question early
+  Clarifying  line 5   States an assumption
+  Clarifying  line 5   Pins down the goal
+  Clarifying  line 17  Sets scope or constraints
+  User focus  line 5   Talks about users or customers
+  User focus  line 11  Segments users and picks one
+  User focus  line 7   Names a pain point
+  User focus  line 21  Grounds it in a real moment or journey
+  User focus  line 17  Chooses whom to serve first
+  Structure   line 5   Announces an approach
+  Structure   line 17  Moves in ordered steps
+  Structure   line 9   Laid out as a list or sections
+  Structure   line 33  Lands a summary
+  Trade-offs  line 25  Compares options
+  Trade-offs  line 31  Names a risk or downside
+  Trade-offs  line 31  Says what it would not do
+  Timing               Fits the time box
+
+  Follow-ups an interviewer would ask
+  1. What single number tells you version one worked, and what would stop you
+     shipping?
+  2. Real-time accuracy costs money. What would you cut to pay for it?
+

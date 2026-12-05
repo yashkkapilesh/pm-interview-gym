@@ -1,0 +1,247 @@
+{
+  "tool": "pm-interview-gym",
+  "version": "0.1.0",
+  "source": "examples/answers/signups-drop.md",
+  "question": {
+    "id": "ex-signups-drop",
+    "type": "execution",
+    "company": "any",
+    "difficulty": "medium",
+    "minutes": 7,
+    "keywords": [
+      "funnel",
+      "platform",
+      "release",
+      "tracking",
+      "seasonality",
+      "marketing",
+      "region"
+    ],
+    "title": "Sign-ups dropped 20% week over week. What do you do?",
+    "prompt": "You are the PM for a consumer app's onboarding. The dashboard turned red this morning.",
+    "followups": {
+      "clarify": "Is the drop real, or could it be a tracking change?",
+      "diagnosis": "Which cut of the data would you look at first, and what would it rule out?",
+      "metrics": "Which metrics would you check alongside sign-ups?",
+      "tradeoffs": "If a release caused it, do you roll back now or investigate first?",
+      "structure": "Give me your plan for the next two hours."
+    },
+    "good": [
+      "Checks data quality first (tracking, definitions, dashboards).",
+      "Separates internal causes (release, experiment, outage) from external ones (seasonality, competitor, marketing spend).",
+      "Segments by platform, region, channel and funnel step.",
+      "Ends with a decision and who to tell."
+    ],
+    "source": "questions/execution/ex-signups-drop.md"
+  },
+  "rounds": [
+    {
+      "n": 1,
+      "id": "clarify",
+      "label": "Clarifying",
+      "asks": "Asks about the goal, scope and constraints, or states assumptions, before solving",
+      "points": 5,
+      "running": 5,
+      "hits": [
+        {
+          "signal": "clarify",
+          "label": "Says it wants to clarify",
+          "line": 4,
+          "text": "…not, maybe marketing stopped a campaign, so I would ask them as well. Then we fix it and keep an eye…"
+        }
+      ],
+      "missing": [
+        "Asks the interviewer a question early",
+        "States an assumption",
+        "Pins down the goal",
+        "Sets scope or constraints"
+      ],
+      "note": "Missing: asks the interviewer a question early, states an assumption, pins down the goal, sets scope or constraints",
+      "fix": "Open with one or two clarifying questions (who is it for, what is the goal, what is out of scope) and say your assumptions out loud before you solve."
+    },
+    {
+      "n": 2,
+      "id": "diagnosis",
+      "label": "Diagnosis",
+      "asks": "Checks the data, separates internal from external causes and segments the problem",
+      "points": 6,
+      "running": 11,
+      "hits": [
+        {
+          "signal": "internal",
+          "label": "Looks for internal causes",
+          "line": 4,
+          "text": "…something changed in the app, maybe a release went out that broke the sign up button. I…"
+        },
+        {
+          "signal": "external",
+          "label": "Looks for external causes",
+          "line": 4,
+          "text": "…come back. If not, maybe marketing stopped a campaign, so I would ask them as well. Then we fix it…"
+        }
+      ],
+      "missing": [
+        "Checks the data is real",
+        "Segments the data",
+        "Walks the funnel",
+        "Forms and tests hypotheses"
+      ],
+      "note": "Missing: checks the data is real, segments the data, walks the funnel, forms and tests hypotheses",
+      "fix": "Check the data first (tracking, definitions), then list internal and external causes, and segment by platform, region, channel and funnel step before you guess."
+    },
+    {
+      "n": 3,
+      "id": "structure",
+      "label": "Structure",
+      "asks": "Signposts an approach, moves through it in order and lands a summary",
+      "points": 2,
+      "running": 13,
+      "hits": [],
+      "missing": [
+        "Announces an approach",
+        "Moves in ordered steps",
+        "Laid out as a list or sections",
+        "Lands a summary"
+      ],
+      "note": "Nothing the judges could count",
+      "fix": "Say your plan in one sentence (\"I will cover users, problems, solutions, then metrics\"), walk through it in order, and close with a two-line recap."
+    },
+    {
+      "n": 4,
+      "id": "metrics",
+      "label": "Metrics",
+      "asks": "Defines success with specific metrics, a target and a guardrail",
+      "points": 2,
+      "running": 15,
+      "hits": [],
+      "missing": [
+        "Defines success",
+        "Names a specific metric",
+        "Puts a number on it",
+        "Adds a guardrail or counter-metric",
+        "Sets a target or baseline"
+      ],
+      "note": "Nothing the judges could count",
+      "fix": "Pick one success metric tied to the goal, give it a target (\"repeat orders from 20% to 30% in 90 days\") and name a guardrail you will not let get worse."
+    },
+    {
+      "n": 5,
+      "id": "tradeoffs",
+      "label": "Trade-offs",
+      "asks": "Weighs options, names risks and says what it would not do",
+      "points": 2,
+      "running": 17,
+      "hits": [],
+      "missing": [
+        "Names a trade-off",
+        "Compares options",
+        "Names a risk or downside",
+        "Says what it would not do",
+        "Makes the call conditional on evidence"
+      ],
+      "note": "Nothing the judges could count",
+      "fix": "For your main idea, name one alternative you rejected and why, one risk, and one thing you would deliberately not build in version one."
+    },
+    {
+      "n": 6,
+      "id": "time",
+      "label": "Timing",
+      "asks": "Fits the time box: not rushed, not rambling",
+      "points": 1,
+      "running": 18,
+      "hits": [],
+      "missing": [
+        "Fits the time box"
+      ],
+      "note": "0:36 estimated at 130 words a minute, target 7 min (short)",
+      "fix": "Aim for the target length. Too short usually means a skipped step; too long usually means no structure. Practise with the timer."
+    }
+  ],
+  "total": 18,
+  "max": 60,
+  "percent": 30,
+  "decision": {
+    "key": "points",
+    "label": "Lost on points",
+    "short": "Lost on points",
+    "plain": "Not there yet. Work on the lost rounds one at a time."
+  },
+  "headlineShort": "Lost on points: work on structure",
+  "headline": "Lost on points, weakest on structure and metrics",
+  "summary": "18 of 60 points across 6 rounds. Strongest round: diagnosis (6). 6 rounds under 8: clarifying, diagnosis, structure, metrics, trade-offs, timing.",
+  "stats": {
+    "words": 77,
+    "keywordsHit": [
+      "release",
+      "marketing"
+    ],
+    "keywordsMissed": [
+      "funnel",
+      "platform",
+      "tracking",
+      "seasonality",
+      "region"
+    ]
+  },
+  "followups": [
+    {
+      "round": "Structure",
+      "question": "Give me your plan for the next two hours."
+    },
+    {
+      "round": "Metrics",
+      "question": "Which metrics would you check alongside sign-ups?"
+    },
+    {
+      "round": "Trade-offs",
+      "question": "If a release caused it, do you roll back now or investigate first?"
+    }
+  ],
+  "best": {
+    "n": 2,
+    "id": "diagnosis",
+    "label": "Diagnosis",
+    "asks": "Checks the data, separates internal from external causes and segments the problem",
+    "points": 6,
+    "running": 11,
+    "hits": [
+      {
+        "signal": "internal",
+        "label": "Looks for internal causes",
+        "line": 4,
+        "text": "…something changed in the app, maybe a release went out that broke the sign up button. I…"
+      },
+      {
+        "signal": "external",
+        "label": "Looks for external causes",
+        "line": 4,
+        "text": "…come back. If not, maybe marketing stopped a campaign, so I would ask them as well. Then we fix it…"
+      }
+    ],
+    "missing": [
+      "Checks the data is real",
+      "Segments the data",
+      "Walks the funnel",
+      "Forms and tests hypotheses"
+    ],
+    "note": "Missing: checks the data is real, segments the data, walks the funnel, forms and tests hypotheses",
+    "fix": "Check the data first (tracking, definitions), then list internal and external causes, and segment by platform, region, channel and funnel step before you guess."
+  },
+  "worst": {
+    "n": 3,
+    "id": "structure",
+    "label": "Structure",
+    "asks": "Signposts an approach, moves through it in order and lands a summary",
+    "points": 2,
+    "running": 13,
+    "hits": [],
+    "missing": [
+      "Announces an approach",
+      "Moves in ordered steps",
+      "Laid out as a list or sections",
+      "Lands a summary"
+    ],
+    "note": "Nothing the judges could count",
+    "fix": "Say your plan in one sentence (\"I will cover users, problems, solutions, then metrics\"), walk through it in order, and close with a two-line recap."
+  }
+}

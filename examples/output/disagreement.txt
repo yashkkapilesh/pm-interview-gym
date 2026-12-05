@@ -1,0 +1,48 @@
+
+  pm-interview-gym  Behavioural, 5-minute answer
+                    Tell me about a time you disagreed with an engineering lead.
+
+  54/60  Won by unanimous decision, weakest on ownership
+  54 of 60 points across 6 rounds. Strongest round: story (10). 2 rounds under
+  8: ownership, result. Strong answer. Ready for the real thing.
+
+  Rd  Round        Points        Score  Total
+   1  Story        ■■■■■■■■■■     10     10
+   2  Ownership    ■■■■■■■□□□      7     17
+   3  Result       ■■■■■■■□□□      7     24
+   4  Reflection   ■■■■■■■■■■     10     34
+   5  Trade-offs   ■■■■■■■■■■     10     44
+   6  Timing       ■■■■■■■■■■     10     54
+      Decision     Won by unanimous decision
+
+  Time    4:20 timed, target 5 min      Words 239      Topic words 3/7
+
+  Rounds to win next time
+  Ownership 7   Say "I" for the parts you did: the decision you made, the
+                meeting you called, the analysis you ran. Keep "we" for the
+                team's work.
+  Result 7      End with the result in numbers: what changed, by how much,
+                over what time, and for whom.
+
+  Evidence
+  Story       line 5   Sets the situation
+  Story       line 5   States the task or goal
+  Story       line 9   Describes the actions taken
+  Story       line 13  Closes with the outcome
+  Ownership            Speaks mostly in the first person
+  Ownership   line 9   Uses first-person action verbs
+  Result      line 13  States the impact
+  Result      line 13  Puts a number on it
+  Reflection  line 9   Says what it learned
+  Reflection  line 15  Says what it would do differently
+  Reflection  line 15  Shows a lasting change
+  Trade-offs  line 11  Names a trade-off
+  Trade-offs  line 9   Compares options
+  Trade-offs  line 7   Names a risk or downside
+  Trade-offs  line 11  Says what it would not do
+  Timing               Fits the time box
+
+  Follow-ups an interviewer would ask
+  1. What did you personally do, as opposed to the team?
+  2. What was the measurable outcome?
+

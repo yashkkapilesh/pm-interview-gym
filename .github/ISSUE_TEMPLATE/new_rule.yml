@@ -1,0 +1,25 @@
+name: New question or scoring signal
+description: Add a question to the bank, or a phrase/pattern that a scoring round should count.
+labels: [rule]
+body:
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Kind
+      options: [New question, Scoring signal for an existing round, New round, Follow-up question]
+    validations:
+      required: true
+  - type: textarea
+    id: rule
+    attributes:
+      label: Question or signal
+      description: For a question, paste the Markdown file. For a signal, the exact phrase or pattern and the round it belongs to. It must be computable without an LLM.
+    validations:
+      required: true
+  - type: textarea
+    id: examples
+    attributes:
+      label: Should count / should not count
+      description: At least one answer snippet of each, so we can add tests and avoid false positives.
+    validations:
+      required: true

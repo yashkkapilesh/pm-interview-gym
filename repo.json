@@ -1,0 +1,6 @@
+{
+  "name": "pm-interview-gym",
+  "description": "Mock PM interviews scored like a boxing judge. 24 contributable questions (product sense, execution, strategy, behavioural), type or speak your answer, and get a six-round rubric scorecard: clarifying, users, structure, metrics, trade-offs, timing. Deterministic, local, no API key. Optional BYOK interviewer follow-ups.",
+  "topics": ["product-management", "pm-interview", "interview-practice", "mock-interview", "product-sense", "career", "rubric", "cli", "web-speech", "local-first", "deterministic", "agent-skill"],
+  "homepage": ""
+}

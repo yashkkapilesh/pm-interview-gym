@@ -1,0 +1,50 @@
+
+  pm-interview-gym  Execution and metrics, 7-minute answer
+                    Sign-ups dropped 20% week over week. What do you do?
+
+  18/60  Lost on points, weakest on structure and metrics
+  18 of 60 points across 6 rounds. Strongest round: diagnosis (6). 6 rounds
+  under 8: clarifying, diagnosis, structure, metrics, trade-offs, timing. Not
+  there yet. Work on the lost rounds one at a time.
+
+  Rd  Round        Points        Score  Total
+   1  Clarifying   ■■■■■□□□□□      5      5
+   2  Diagnosis    ■■■■■■□□□□      6     11
+   3  Structure    ■■□□□□□□□□      2     13
+   4  Metrics      ■■□□□□□□□□      2     15
+   5  Trade-offs   ■■□□□□□□□□      2     17
+   6  Timing       ■□□□□□□□□□      1     18
+      Decision     Lost on points
+
+  Time    0:36 estimated, target 7 min      Words 77      Topic words 2/7
+
+  Rounds to win next time
+  Clarifying 5  Open with one or two clarifying questions (who is it for, what
+                is the goal, what is out of scope) and say your assumptions
+                out loud before you solve.
+  Diagnosis 6   Check the data first (tracking, definitions), then list
+                internal and external causes, and segment by platform, region,
+                channel and funnel step before you guess.
+  Structure 2   Say your plan in one sentence ("I will cover users, problems,
+                solutions, then metrics"), walk through it in order, and close
+                with a two-line recap.
+  Metrics 2     Pick one success metric tied to the goal, give it a target
+                ("repeat orders from 20% to 30% in 90 days") and name a
+                guardrail you will not let get worse.
+  Trade-offs 2  For your main idea, name one alternative you rejected and why,
+                one risk, and one thing you would deliberately not build in
+                version one.
+  Timing 1      Aim for the target length. Too short usually means a skipped
+                step; too long usually means no structure. Practise with the
+                timer.
+
+  Evidence
+  Clarifying  line 4   Says it wants to clarify
+  Diagnosis   line 4   Looks for internal causes
+  Diagnosis   line 4   Looks for external causes
+
+  Follow-ups an interviewer would ask
+  1. Give me your plan for the next two hours.
+  2. Which metrics would you check alongside sign-ups?
+  3. If a release caused it, do you roll back now or investigate first?
+
